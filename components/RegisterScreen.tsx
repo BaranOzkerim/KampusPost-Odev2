@@ -7,8 +7,10 @@ import {
   Alert,
 } from 'react-native';
 import CustomInput from './CustomInput';
+import { useNavigation } from '@react-navigation/native';
 
-const RegisterScreen = ({ navigation }: any) => {
+const RegisterScreen = () => {
+  const navigation = useNavigation<any>();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');

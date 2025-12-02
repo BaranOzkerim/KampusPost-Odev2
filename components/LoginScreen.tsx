@@ -2,7 +2,12 @@ import React, { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import CustomInput from './CustomInput';
 
-const LoginScreen = ({ navigation }: any) => {
+import { useNavigation } from '@react-navigation/native';
+
+// ... diğer importların altına ekle
+
+const LoginScreen = () => {
+  const navigation = useNavigation<any>();  // <--- BU SATIRI EKLE
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
 
